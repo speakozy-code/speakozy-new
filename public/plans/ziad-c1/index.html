@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>C1 Fluency & Presentation Course · Ziad Mohamed Ibrahim · Speakozy</title>
+<title>C1 Fluency & Presentation Course · Mr. Ziad Mohamed Ibrahim · Speakozy</title>
 <meta name="robots" content="noindex,nofollow">
 <meta name="description" content="Your personal 8-session C1 speaking course plan by Speakozy.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -121,24 +121,60 @@ footer{margin-top:80px;background:var(--navy);color:#98A2B3;padding:34px 0;font-
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}footer b{color:var(--green);font-family:'Jua';font-weight:400;font-size:18px}
 @media(max-width:900px){.stats,.grid4{grid-template-columns:repeat(2,1fr)}.road{grid-template-columns:repeat(4,1fr)}.panel,.two{grid-template-columns:minmax(0,1fr)}.words{grid-template-columns:repeat(2,1fr)}.flow{grid-template-columns:1fr 1fr}nav ul{display:none}}
 @media(max-width:560px){.words,.acts,.opts{grid-template-columns:1fr}.road{grid-template-columns:repeat(2,1fr)}}
+
+html.js .rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+html.js .rv.in{opacity:1;transform:none}
+@keyframes up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-18px)}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes pop{from{opacity:0;transform:scale(.85)}to{opacity:1;transform:none}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(18,206,144,.6)}100%{box-shadow:0 0 0 16px rgba(18,206,144,0)}}
+@keyframes shine{from{background-position:-200% 0}to{background-position:200% 0}}
+.hr1,.hr2,.hr3,.hr4,.hr5{animation:up .8s both}.hr2{animation-delay:.12s}.hr3{animation-delay:.26s}.hr4{animation-delay:.4s}.hr5{animation-delay:.54s}
+.welcome{font-family:'Jua';font-size:24px;color:var(--green);margin:0 0 14px}
+.hero h1{background:linear-gradient(100deg,#fff 30%,#12CE90 50%,#fff 70%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:up .8s .12s both,shine 6s 1s linear infinite}
+.orb{position:absolute;border-radius:50%;filter:blur(2px);animation:float 7s ease-in-out infinite;opacity:.9}
+.tl{transform-origin:left;animation:grow .9s ease both}
+.road.fr .rd{animation:pop .5s both}
+.act,.btn,.rd,.card,.stat{transition:transform .2s,box-shadow .2s,border-color .2s,background .2s}
+.card:hover,.stat:hover{transform:translateY(-3px);box-shadow:0 14px 30px -18px rgba(11,18,32,.35)}
+.btn:hover{transform:translateY(-2px)}
+.next{background:var(--navy);color:#fff;border-radius:22px;padding:26px 30px;display:flex;gap:26px;align-items:center;flex-wrap:wrap;margin-bottom:22px;position:relative;overflow:hidden}
+.next .cd{font-family:'Jua';font-size:62px;line-height:1;color:var(--green)}
+.next small{color:#98A2B3;letter-spacing:.1em;font-size:12px}
+.next .tt{font-family:'Jua';font-size:26px;line-height:1.15}
+.sched{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.sc{background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:18px;position:relative;cursor:pointer;text-align:left;font:inherit;color:inherit}
+.sc:hover{transform:translateY(-4px);border-color:var(--green)}
+.sc .dd{font-family:'Jua';font-size:15px;color:var(--gtxt);letter-spacing:.02em}
+.sc .dn{font-family:'Jua';font-size:34px;line-height:1.05;margin:6px 0 4px}
+.sc .tp{font-size:14px;color:var(--mut);min-height:40px}
+.sc .due{font-size:12.5px;color:var(--mut);border-top:1px dashed var(--line);margin-top:10px;padding-top:8px}
+.sc .tag{position:absolute;top:14px;right:14px;font-size:11px;padding:3px 10px;border-radius:999px;background:var(--line);color:var(--mut);font-family:'Jua'}
+.sc.today{border-color:var(--green);background:var(--mint);animation:pulse 1.8s infinite}.sc.today .tag{background:var(--green);color:#04231A}
+.sc.done{opacity:.65}.sc.done .tag{background:#CDEFE3;color:#066B4C}
+.dchip{display:inline-block;padding:5px 14px;border-radius:999px;background:var(--navy);color:var(--green);font-family:'Jua';font-size:14px;margin-bottom:8px}
+@media(max-width:900px){.sched{grid-template-columns:repeat(2,1fr)}.next .cd{font-size:48px}}
+@media(max-width:560px){.sched{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html.js .rv{opacity:1;transform:none}.hr1,.hr2,.hr3,.hr4,.hr5,.tl,.road.fr .rd,.orb,.sc.today,.hero h1{animation:none!important}.hero h1{-webkit-text-fill-color:#fff;background:none}}
 @media print{nav,.btns,.vtools,.quiz,.tabs{display:none!important}.fc{height:auto}.fc .in{transform:none!important}.fc .b{display:none}.fc .f{position:static}section{padding-top:30px;break-inside:avoid}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 <nav><div class="wrap"><a class="brand" href="#top">Speakozy</a>
-<ul><li><a class="l" href="#overview">Overview</a></li><li><a class="l" href="#sessions">Sessions</a></li><li><a class="l" href="#vocab">Vocabulary</a></li><li><a class="l" href="#present">Presenting</a></li><li><a class="l" href="#progress">Progress</a></li></ul></div></nav>
+<ul><li><a class="l" href="#overview">Overview</a></li><li><a class="l" href="#schedule">Schedule</a></li><li><a class="l" href="#sessions">Sessions</a></li><li><a class="l" href="#vocab">Vocabulary</a></li><li><a class="l" href="#present">Presenting</a></li><li><a class="l" href="#progress">Progress</a></li></ul></div></nav>
 
-<header class="hero" id="top"><div class="wrap">
-<div class="eyebrow">SPEAKOZY · PRIVATE COACHING · C1</div>
-<h1>Fluency &amp; Presentation Course</h1>
-<p class="lead">Eight 90-minute speaking sessions designed to sharpen your fluency, widen your range and turn you into a confident, persuasive presenter.</p>
-<div class="for"><div><small>PREPARED FOR</small><b>Ziad Mohamed Ibrahim</b></div></div>
-<div class="btns"><a class="btn" href="#sessions">Explore the sessions</a><a class="btn ghost" href="#vocab">Practise vocabulary</a></div>
+<header class="hero" id="top"><i class="orb" style="width:120px;height:120px;right:8%;top:14%;background:radial-gradient(circle at 30% 30%,#12CE90,#0B7A58)"></i><i class="orb" style="width:46px;height:46px;right:22%;bottom:18%;background:#F59E0B;animation-delay:-2s"></i><i class="orb" style="width:26px;height:26px;right:36%;top:20%;background:#3B82F6;animation-delay:-4s"></i><div class="wrap">
+<div class="eyebrow hr1">SPEAKOZY · PRIVATE COACHING · C1</div>
+<h1 class="hr2">Fluency &amp; Presentation Course</h1><div class="welcome hr2">Welcome, Mr. Ziad 👋 Your journey starts today.</div>
+<p class="lead hr3">Mr. Ziad, here are eight 90-minute speaking sessions designed to sharpen your fluency, widen your range and turn you into a confident, persuasive presenter.</p>
+<div class="for hr4"><div><small>PREPARED FOR</small><b>Mr. Ziad Mohamed Ibrahim</b></div></div>
+<div class="btns hr5"><a class="btn" href="#sessions">Explore the sessions</a><a class="btn ghost" href="#vocab">Practise vocabulary</a></div>
 </div></header>
 
 <main class="wrap">
-<div class="stats">
+<div class="stats rv">
 <div class="stat"><b>8</b><span>online sessions</span></div>
 <div class="stat"><b>90</b><span>minutes each</span></div>
 <div class="stat"><b>120</b><span>advanced words</span></div>
@@ -146,11 +182,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </div>
 
 <section id="overview">
-<div class="sh"><div class="eyebrow">THE ROADMAP</div><h2>Eight topics, one clear progression</h2><p>Each session ends with homework: a 10-minute presentation on the next topic. Click a session to open its full plan.</p></div>
-<div class="road" id="road"></div>
+<div class="sh rv"><div class="eyebrow">THE ROADMAP</div><h2>Eight topics, one clear progression</h2><p>Each session ends with homework: a 10-minute presentation on the next topic. Click a session to open its full plan.</p></div>
+<div class="road fr" id="road"></div>
 
-<div class="sh" style="margin-top:44px"><div class="eyebrow">THE FORMAT</div><h2>What happens in every session</h2></div>
-<div class="flow">
+<div class="sh rv" style="margin-top:44px"><div class="eyebrow">THE FORMAT</div><h2>What happens in every session</h2></div>
+<div class="flow rv">
 <div class="fl"><b>10′</b>Error follow-up<br><small>Review mistakes from your last session.</small></div>
 <div class="fl"><b>25′</b>Your presentation<br><small>10 minutes plus live Q&amp;A.</small></div>
 <div class="fl"><b>15′</b>Topic discussion<br><small>Ideas, opinions and new vocabulary.</small></div>
@@ -160,14 +196,21 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <p style="color:var(--mut);margin-top:14px">Sessions 1, 4 and 8 are recorded so you can see your own progress.</p>
 </section>
 
+<section id="schedule">
+<div class="sh rv"><div class="eyebrow">YOUR SCHEDULE</div><h2>Every Saturday and Tuesday</h2><p>Eight sessions, starting today. Your homework presentation is always due at the next session.</p></div>
+<div class="next rv" id="next"></div>
+<div class="sched" id="sched"></div>
+<div style="margin-top:18px" class="rv"><button class="btn" id="ics">Add all sessions to my calendar</button></div>
+</section>
+
 <section id="sessions">
-<div class="sh"><div class="eyebrow">SESSION PLANNER</div><h2>Session by session</h2></div>
+<div class="sh rv"><div class="eyebrow">SESSION PLANNER</div><h2>Session by session</h2></div>
 <div class="tabs" id="tabs"></div>
 <div id="panel"></div>
 </section>
 
 <section id="vocab">
-<div class="sh"><div class="eyebrow">VOCABULARY LAB</div><h2>120 words, 15 for each session</h2><p>Tap a card to flip it. Mark the words you know, search across all sessions, or test yourself with a quick quiz.</p></div>
+<div class="sh rv"><div class="eyebrow">VOCABULARY LAB</div><h2>120 words, 15 for each session</h2><p>Tap a card to flip it. Mark the words you know, search across all sessions, or test yourself with a quick quiz.</p></div>
 <div class="tabs" id="vtabs"></div>
 <div class="vtools">
 <input type="search" id="q" placeholder="Search any word or meaning…" aria-label="Search vocabulary">
@@ -180,12 +223,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </section>
 
 <section id="present">
-<div class="sh"><div class="eyebrow">PRESENTATION TOOLKIT</div><h2>How to deliver a 10-minute talk</h2><p>Use this structure every week. Hover over a block to see its purpose.</p></div>
-<div class="card">
+<div class="sh rv"><div class="eyebrow">PRESENTATION TOOLKIT</div><h2>How to deliver a 10-minute talk</h2><p>Use this structure every week. Hover over a block to see its purpose.</p></div>
+<div class="card rv">
 <div class="pres" id="pres"></div>
 <p id="presTip" style="margin:0;color:var(--mut)">Hover or tap a block.</p>
 </div>
-<div class="two" style="margin-top:20px">
+<div class="two rv" style="margin-top:20px">
 <div class="card"><h4 style="margin-top:0">How you will be assessed</h4>
 <table class="rub">
 <tr><th>Fluency</th><td>Speaks at a natural pace, with few long pauses and a smooth flow of ideas.</td></tr>
@@ -201,8 +244,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </section>
 
 <section id="progress">
-<div class="sh"><div class="eyebrow">YOUR PROGRESS</div><h2>Track your journey</h2><p>Your ticks and known words are saved in this browser.</p></div>
-<div class="card pcard">
+<div class="sh rv"><div class="eyebrow">YOUR PROGRESS</div><h2>Track your journey</h2><p>Your ticks and known words are saved in this browser.</p></div>
+<div class="card pcard rv">
 <div><div class="tot" id="pWords">0/120</div><div style="color:var(--mut)">words marked as known</div></div>
 <div><div class="tot" id="pHw">0/8</div><div style="color:var(--mut)">homework tasks completed</div></div>
 <div style="flex:1;min-width:200px"><div class="prog"><i id="pBar"></i></div></div>
@@ -210,7 +253,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </div>
 </section>
 </main>
-<footer><div class="wrap"><div><b>Speakozy</b><br>English conversation academy · speakozy.com</div><div>Prepared for Ziad Mohamed Ibrahim · C1 Fluency &amp; Presentation Course</div></div></footer>
+<footer><div class="wrap"><div><b>Speakozy</b><br>English conversation academy · speakozy.com</div><div>Prepared for Mr. Ziad Mohamed Ibrahim · C1 Fluency &amp; Presentation Course</div></div></footer>
 
 <script>
 const SESSIONS = [
@@ -394,7 +437,7 @@ const knownCount=s=>SESSIONS[s].words.filter(w=>st.known[key(s,w[0])]).length;
 const TL=[["Error follow-up",10,"#12A97A"],["Your presentation + Q&A",25,"#0B1220"],["Topic discussion",15,"#3B82F6"],["Six speaking activities",35,"#F59E0B"],["Homework brief",5,"#8B5CF6"]];
 const HW_STEPS=n=>["Choose your angle and write one sentence: what should we remember?","Outline: hook, three main points, conclusion","Add real examples from your own experience","Use at least 8 of the session’s new words","Rehearse aloud, aiming for 10 minutes","Send me your outline before the session"];
 
-function road(){$('#road').innerHTML=SESSIONS.map((s,i)=>`<button class="rd ${i===st.cur?'on':''}" data-i="${i}"><span class="n">${String(i+1).padStart(2,'0')}</span><span class="tt">${esc(s.short)}</span><div class="bar"><i style="width:${knownCount(i)/15*100}%"></i></div></button>`).join('');
+function road(){$('#road').innerHTML=SESSIONS.map((s,i)=>`<button class="rd ${i===st.cur?'on':''}" data-i="${i}"><span class="n">${String(i+1).padStart(2,'0')}</span><span class="tt">${esc(s.short)}</span><span class="tt" style="color:var(--gtxt);min-height:0;margin-top:4px;font-family:Jua">${dShort(D[i])}</span><div class="bar"><i style="width:${knownCount(i)/15*100}%"></i></div></button>`).join('');
  document.querySelectorAll('.rd').forEach(b=>b.onclick=()=>{st.cur=+b.dataset.i;save();render();document.getElementById('sessions').scrollIntoView()})}
 function tabs(id,cur,fn){$(id).innerHTML=SESSIONS.map((s,i)=>`<button class="tab ${i===cur?'on':''}" data-i="${i}">${i+1}. ${esc(s.short)}</button>`).join('');
  document.querySelectorAll(id+' .tab').forEach(b=>b.onclick=()=>fn(+b.dataset.i))}
@@ -402,7 +445,7 @@ function panel(){const i=st.cur,s=SESSIONS[i];
  const hwDone=n=>st.hw[i+'|'+n];
  const steps=s.hw?HW_STEPS(i):["Write down three things you want to keep improving","Review your recordings from sessions 1 and 4","Pick one new topic to keep practising weekly"];
  $('#panel').innerHTML=`<div class="panel"><div class="card">
- <div class="stitle"><span class="big">${String(i+1).padStart(2,'0')}</span><h3>${esc(s.t)}</h3>${[0,3,7].includes(i)?'<span class="chip on" style="cursor:default">Recorded</span>':''}</div>
+ <div class="dchip">${dLong(D[i])}</div><div class="stitle"><span class="big">${String(i+1).padStart(2,'0')}</span><h3>${esc(s.t)}</h3>${[0,3,7].includes(i)?'<span class="chip on" style="cursor:default">Recorded</span>':''}</div>
  <p class="goal">${esc(s.goal)}</p>
  <h4 style="margin-top:6px">Your 90 minutes</h4>
  <div class="tl">${TL.map(t=>`<div title="${t[0]}" style="width:${t[1]/90*100}%;background:${t[2]}">${t[1]}′</div>`).join('')}</div>
@@ -413,7 +456,7 @@ function panel(){const i=st.cur,s=SESSIONS[i];
  <div class="card"><h4 style="margin-top:0">Skills in focus</h4><ul class="clean">${s.focus.map(f=>`<li>${esc(f)}</li>`).join('')}</ul>
  <h4>Think before the session</h4><ul class="clean">${s.think.map(f=>`<li>${esc(f)}</li>`).join('')}</ul></div>
  <div class="hw" style="margin-top:20px"><h4>${s.hw?'Homework: 10-minute presentation':'After the course'}</h4>
- ${s.hw?`<div class="jua" style="font-size:22px;margin-bottom:8px">${esc(s.hw)}</div>`:''}
+ ${s.hw?`<div class="jua" style="font-size:22px;margin-bottom:4px">${esc(s.hw)}</div><div style="color:#9FB0C8;font-size:14px;margin-bottom:8px">Due: ${dLong(D[i+1])}</div>`:''}
  ${steps.map((t,n)=>`<label class="chk"><input type="checkbox" data-n="${n}" ${hwDone(n)?'checked':''}><span>${esc(t)}</span></label>`).join('')}</div>
  <a class="btn" style="margin-top:20px;display:block;text-align:center" href="#vocab" id="toVocab">Practise this session’s words</a>
  </div></div>`;
@@ -448,16 +491,41 @@ function quizShow(){const q=Q.items[Q.i];if(!q){const p=Math.round(Q.sc/Q.items.
 const PR=[["Hook",1,"#12A97A","Grab attention: a surprising fact, a question or a short story."],["Introduction",1,"#0B1220","Say your topic, why it matters and your three points."],["Point 1",2,"#3B82F6","Claim, evidence, example. Then a clear link to the next point."],["Point 2",2,"#6366F1","Keep the same pattern so the audience can follow."],["Point 3",2,"#F59E0B","Your strongest or most original point."],["Conclusion",2,"#8B5CF6","Summarise, give your takeaway and a call to action."]];
 $('#pres').innerHTML=PR.map(p=>`<div style="flex:${p[1]};background:${p[2]}" data-t="${esc(p[3])}" tabindex="0" role="button">${p[0]}<br>${p[1]}′</div>`).join('');
 document.querySelectorAll('#pres div').forEach(d=>{const s=()=>$('#presTip').textContent=d.dataset.t;d.onmouseenter=s;d.onclick=s;d.onfocus=s});
+
+/* schedule */
+const D=["2026-12-19","2026-12-22","2026-12-26","2026-12-29","2027-01-02","2027-01-05","2027-01-09","2027-01-12"].map(s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)});
+const fmt=(d,o)=>d.toLocaleDateString('en-GB',o);
+const dShort=d=>fmt(d,{weekday:'short',day:'numeric',month:'short'});
+const dLong=d=>fmt(d,{weekday:'long',day:'numeric',month:'long'});
+const T0=(()=>{const n=new Date();return new Date(n.getFullYear(),n.getMonth(),n.getDate())})();
+const dayDiff=d=>Math.round((d-T0)/864e5);
+function sched(){
+ const nx=D.findIndex(d=>dayDiff(d)>=0);
+ if(nx<0){$('#next').innerHTML='<div><div class="tt">Course complete. Congratulations, Mr. Ziad!</div></div>'}
+ else{const df=dayDiff(D[nx]);$('#next').innerHTML=`<div class="cd">${df===0?'Today':df}</div><div><small>${df===0?'YOUR SESSION IS':df===1?'DAY UNTIL YOUR NEXT SESSION':'DAYS UNTIL YOUR NEXT SESSION'}</small><div class="tt">Session ${nx+1}: ${esc(SESSIONS[nx].t)}</div><div style="color:#C7D0DD;margin-top:4px">${dLong(D[nx])}</div></div>`}
+ $('#sched').innerHTML=D.map((d,i)=>{const df=dayDiff(d);const cl=df===0?'today':df<0?'done':'';const tag=df===0?'TODAY':df<0?'DONE':'UPCOMING';const s=SESSIONS[i];
+  return `<button class="sc rv ${cl}" data-i="${i}" style="transition-delay:${(i%4)*80}ms"><span class="tag">${tag}</span><div class="dd">${fmt(d,{weekday:'long'}).toUpperCase()}</div><div class="dn">${fmt(d,{day:'numeric',month:'short'})}</div><div class="tp">${String(i+1).padStart(2,'0')} · ${esc(s.t)}</div><div class="due">${s.hw?'Presentation due: '+dShort(D[i+1]):'Final session'}</div></button>`}).join('');
+ document.querySelectorAll('.sc').forEach(b=>b.onclick=()=>{st.cur=+b.dataset.i;save();render();document.getElementById('sessions').scrollIntoView()});
+ observe()}
+function ics(){const p=n=>String(n).padStart(2,'0');const f=d=>d.getFullYear()+p(d.getMonth()+1)+p(d.getDate());
+ let o=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Speakozy//C1 Course//EN'];
+ D.forEach((d,i)=>{const e=new Date(d.getFullYear(),d.getMonth(),d.getDate()+1);o.push('BEGIN:VEVENT','UID:speakozy-c1-ziad-'+(i+1)+'@speakozy.com','DTSTAMP:'+f(T0)+'T000000Z','DTSTART;VALUE=DATE:'+f(d),'DTEND;VALUE=DATE:'+f(e),'SUMMARY:Speakozy C1 Session '+(i+1)+': '+SESSIONS[i].t,'DESCRIPTION:'+(SESSIONS[i].hw?'Homework: 10-minute presentation on '+SESSIONS[i].hw:'Final session'),'END:VEVENT')});
+ o.push('END:VCALENDAR');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([o.join('\r\n')],{type:'text/calendar'}));a.download='speakozy-c1-course.ics';a.click()}
+/* animation helpers */
+const rvIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rvIO.unobserve(e.target);if(e.target.classList.contains('stats'))count()}}),{threshold:.12});
+function observe(){document.querySelectorAll('.rv:not(.in)').forEach(e=>rvIO.observe(e))}
+function count(){document.querySelectorAll('.stat b').forEach(b=>{const n=+b.textContent;if(!n||matchMedia('(prefers-reduced-motion:reduce)').matches)return;let k=0;const step=()=>{k+=Math.max(1,Math.ceil(n/30));if(k>=n){b.textContent=n;return}b.textContent=k;requestAnimationFrame(step)};step()})}
+document.documentElement.classList.add('js');
 /* wiring */
 function render(){tabs('#tabs',st.cur,i=>{st.cur=i;save();render()});panel();road()}
 $('#q').oninput=()=>{quizOff();vocab()};
 $('#onlyNew').onclick=()=>{st.hide=!st.hide;save();vocab()};
 $('#quizBtn').onclick=()=>{$('#quiz').classList.contains('on')?quizOff():quizStart()};
 $('#reset').onclick=()=>{if(confirm('Reset all saved progress?')){st.known={};st.hw={};st.hide=false;save();render();vocab()}};
-const secs=['overview','sessions','vocab','present','progress'];
+const secs=['overview','schedule','sessions','vocab','present','progress'];
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)document.querySelectorAll('nav a.l').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-40% 0px -55% 0px'});
 secs.forEach(s=>io.observe(document.getElementById(s)));
-render();vocab();
+$("#ics").onclick=ics;sched();render();vocab();observe();setTimeout(()=>$("#road").classList.remove("fr"),1500);
 </script>
 </body>
 </html>
